@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CyberShaper | Find Your Perfect Board</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CyberShaperStyle.css">
+</head>
+<body>
+  <main class="board-finder-page">
+    <section class="board-finder" aria-labelledby="finder-heading">
+      <h1 id="finder-heading">Find Your Perfect Board</h1>
+      <p>Answer a few quick questions</p>
+      <form class="board-finder-form" action="#" method="get">
+        <fieldset>
+          <legend>What size waves do you surf the most?</legend>
+          <label><input type="radio" name="wave_size" value="1-2" checked> 1-2 feet</label>
+          <label><input type="radio" name="wave_size" value="3-5"> 3-5 feet</label>
+          <label><input type="radio" name="wave_size" value="6-plus"> 6+ feet</label>
+        </fieldset>
+        <fieldset>
+          <legend>What style of surfing do you hope to pursue with this board?</legend>
+          <label><input type="radio" name="surfing_style" value="high-performance" checked> High Performance</label>
+          <label><input type="radio" name="surfing_style" value="cruising"> Cruising</label>
+          <label><input type="radio" name="surfing_style" value="hybrid"> Hybrid</label>
+        </fieldset>
+        <fieldset>
+          <legend>How many waves do you get per session on average?</legend>
+          <label><input type="radio" name="waves_per_session" value="0-2" checked> 0-2</label>
+          <label><input type="radio" name="waves_per_session" value="3-6"> 3-6</label>
+          <label><input type="radio" name="waves_per_session" value="6-plus"> 6+</label>
+        </fieldset>
+        <fieldset>
+          <legend>How long have you been surfing?</legend>
+          <label><input type="radio" name="experience" value="less-than-one-year" checked> Less than one year</label>
+          <label><input type="radio" name="experience" value="1-3-years"> 1-3 years</label>
+          <label><input type="radio" name="experience" value="3-plus-years"> 3+ years</label>
+        </fieldset>
+        <fieldset>
+          <legend>What boards do you currently own? Select multiple if applicable.</legend>
+          <label><input type="checkbox" name="current_boards" value="longboard" checked> Longboard</label>
+          <label><input type="checkbox" name="current_boards" value="fish-midlength"> Fish/Midlength</label>
+          <label><input type="checkbox" name="current_boards" value="high-performance-shortboard"> High Performance Shortboard</label>
+        </fieldset>
+        <button type="submit">Find my board</button>
+      </form>
+      <section id="board-result" hidden>
+        <br>
+        <h2>Your recommended surfboard</h2>
+        <h3 id="recommended-board"></h3>
+        <p id="recommendation-reason"></p>
+        <p id="recommendation-scores"></p>
+</section>
+
+      <p><a href="index.html">Back to home</a></p>
+    </section>
+  </main>
+
+  <script src="CyberShaperScript.js"></script>
+</body>
+</html>
