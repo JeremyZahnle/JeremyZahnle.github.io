@@ -1,2 +1,5 @@
-# CyberShaper
+# Cyber Shaper
 A website that helps users find a surfboard that is right for them
+Built by Jeremy Zahnle, for people who are trying to learn more about surfboards, and possibly even purchasing a new board! The homepage of the website contains information about general surfboard shape/dimension elements that change the way the board feels under your feet. Additionally, the form page will help the user find what surfboard shape is right for them by asking 5 easy questions. After submitting your responses, the JavaScript side of the web application will determine what surfboard is recommended to you on a points based system. Each answer awards a certain surfboard shape a certain number of points, when the questions are completed; points for each board will be added up and the board with the most points will be displayed as a recommendation. 
+# Recent Changes
+I have recently darkened the paragraph entries for accessible reading. The lack of contrast made text difficult to read. I have also removed the social media links as I did not create any model accounts for Cyber Shaper.
